@@ -1,7 +1,7 @@
 # scutari_core
 
 **Open-Core Edge AI Hardware Profiler & Model Router for Flutter**  
-*Licensed under the MIT License — Zero-Cloud & Zero-Telemetry Guarantee.*
+*GNU GPLv3 and Commercial Dual-License notice [https://scutarilabs.com/commercial-licensing.html] — Zero-Cloud & Zero-Telemetry Guarantee.*
 
 ---
 
